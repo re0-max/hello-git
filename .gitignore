@@ -1,0 +1,15 @@
+# 临时文件与系统文件
+Thumbs.db
+desktop.ini
+*.tmp
+*.log
+
+# Java 项目常见忽略项
+*.class
+target/
+.idea/
+*.iml
+
+# 视频与压缩包（GitHub 单文件限 100MB）
+*.mp4
+*.zip
